@@ -7,6 +7,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.glory.markethub.ui.screens.about.AboutScreen
+import com.glory.markethub.ui.screens.auth.RegisterScreen
 import com.glory.markethub.ui.screens.home.HomeScreen
 import com.glory.markethub.ui.screens.home.HomeScreen2
 import com.glory.markethub.ui.screens.onboarding.OnBoardingScreen1
@@ -68,6 +69,12 @@ fun AppNavHost(
 
         composable(ROUT_SCAFFOLD) {
             ScaffoldScreen(navController)
+        }
+
+
+
+        composable(ROUT_REGISTER) {
+            RegisterScreen(navController)
         }
 
 

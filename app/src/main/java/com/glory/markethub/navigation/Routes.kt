@@ -9,3 +9,6 @@ const val ROUT_PAYMENT = "payment"
 
 const val ROUT_SPLASH= "splash"
 const val ROUT_SCAFFOLD= "scaffold"
+
+
+const val ROUT_REGISTER= "register"

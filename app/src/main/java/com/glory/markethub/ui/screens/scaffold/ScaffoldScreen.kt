@@ -48,14 +48,14 @@ fun ScaffoldScreen(navController: NavController){
 
     //Scaffold
 
-    var selectedIndex by remember { mutableStateOf(1) }
+    var selectedIndex by remember { mutableStateOf(0) }
 
     Scaffold(
 
         //TopBar
         topBar = {
             TopAppBar(
-                title = { Text("Item Screen") },
+                title = { Text("Scaffold Screen") },
                 navigationIcon = {
                     IconButton(onClick = { /* Handle back/nav */ }) {
                         Icon(Icons.Default.ArrowBack, contentDescription = "Back")
@@ -79,6 +79,7 @@ fun ScaffoldScreen(navController: NavController){
 
         //BottomBar
         bottomBar = {
+
             NavigationBar(
                 containerColor = newyellow
             ){
@@ -91,11 +92,23 @@ fun ScaffoldScreen(navController: NavController){
                         navController.navigate(ROUT_HOME)
                     }
                 )
+
                 NavigationBarItem(
                     icon = { Icon(Icons.Default.Favorite, contentDescription = "Favorites") },
                     label = { Text("Favorites") },
                     selected = selectedIndex == 1,
                     onClick = { selectedIndex = 1
+                        navController.navigate(ROUT_HOME)
+                    }
+                )
+
+
+                NavigationBarItem(
+                    icon = { Icon(Icons.Default.Info, contentDescription = "Home") },
+                    label = { Text("Info") },
+                    selected = selectedIndex == 3,
+                    onClick = {
+                        selectedIndex = 3
                         navController.navigate(ROUT_HOME)
                     }
                 )
@@ -127,6 +140,9 @@ fun ScaffoldScreen(navController: NavController){
 
 
                 //Main Contents of the page
+
+
+
 
 
 
